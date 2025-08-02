@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="./contact.css" />
+</head>
+<body>
+
+   <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="./img/logo.png" alt="MYHEALTHWAY Logo" />
+      <span class="brand-name">MyHealthWay</span>
+    </div>
+    <div class="menu-icon" id="menu-icon">&#9776;</div>
+    <div class="nav-links" id="nav-links">
+      <!-- In appointment.html -->
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="./doctor.html">Doctors</a>
+      <a href="./appointment.html">Appointment</a>
+      <a href="./facilities.html">Facilities</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <section class="book" id="book">
+    <h2 class="heading">Contact <span>Us</span></h2>
+
+    <form id="contactForm" onsubmit="return validateForm()">
+
+      <input type="text" placeholder="Enter Full Name" id="name" />
+      <input type="text" placeholder="Enter Email" id="email" />
+      <input type="text" placeholder="+91" id="no" />
+      <input type="text" placeholder="Enter Address" id="address" />
+      <input type="text" placeholder="Subject" id="subject" />
+      <input type="text" placeholder="Message" id="message" />
+
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>MYHEALTHWAY</h3>
+      <p>Your trusted partner in health. We help you book appointments with expert doctors and stay healthy at your convenience.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="./appointment.html">Book Appointment</a></li>
+        <li><a href="index.html">About Us</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><strong>Email:</strong> support@myhealthway.com</p>
+      <p><strong>Phone:</strong> +91-4567823698</p>
+      <p><strong>Address:</strong> Pune, Maharashtra, India</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 MYHEALTHWAY. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+
+  <script src="contact.js"></script>
+</body>
+</html>

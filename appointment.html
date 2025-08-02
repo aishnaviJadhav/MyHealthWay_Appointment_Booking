@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Appointment | MYHEALTHWAY</title>
+  <link rel="stylesheet" href="appointment.css" />
+</head>
+<body>
+
+   <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="./img/logo.png" alt="MYHEALTHWAY Logo" />
+      <span class="brand-name">MyHealthWay</span>
+    </div>
+    <div class="menu-icon" id="menu-icon">&#9776;</div>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="./doctor.html">Doctors</a>
+      <a href="./appointment.html">Appointment</a>
+      <a href="./facilities.html">Facilities</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+  </nav>
+
+
+  <div class="datetime-box" style="margin-top: 50px;">
+    <p id="realtime"></p>
+  </div>
+
+  <section class="appointment-section" id="appointment">
+    <h2>Book Your Appointment</h2>
+    <form id="appointment-form">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="number">Mobile Number:</label>
+      <input type="number" id="number" name="number" required>
+
+      <label for="disease">Select Disease:</label>
+      <select id="disease" name="disease" required>
+        <option value="">-- Select Disease --</option>
+        <option value="Normal Pain">Normal Pain</option>
+        <option value="Joint Pain">Joint Pain</option>
+        <option value="Regular Viral">Regular Viral</option>
+        <option value="Skin Infection">Skin Infection</option>
+        <option value="Fever">Fever</option>
+        <option value="Migraine">Migraine</option>
+        <option value="Diabetes">Diabetes</option>
+        <option value="Heart Issue">Heart Issue</option>
+        <option value="Cancer">Cancer</option>
+      </select>
+
+      <label for="doctor">Recommended Doctor (Specialist):</label>
+      <select id="doctor" name="doctor" required>
+        <option value="">-- Select Doctor --</option>
+        <option value="Dr. Shweta Mehta - General Physician">Dr. Shweta Mehta - General Physician</option>
+        <option value="Dr. Amir Verma - Orthopedic">Dr. Amir Verma - Orthopedic</option>
+        <option value="Dr. Anjali Sharma - General Physician">Dr. Anjali Sharma - General Physician</option>
+        <option value="Dr. Mohan Joshi - Dermatologist">Dr. Mohan Joshi - Dermatologist</option>
+        <option value="Dr. Sakshi Khan - General Physician">Dr. Sakshi Khan - General Physician</option>
+        <option value="Dr. Rohan Patil - Neurologist">Dr. Rohan Patil - Neurologist</option>
+        <option value="Dr. Rohit Rao - Diabetologist">Dr. Rohit Rao - Diabetologist</option>
+        <option value="Dr. Sadhana Desai - Cardiologist">Dr. Sadhana Desai - Cardiologist</option>
+        <option value="Dr. Sachin Joshi - Oncologist">Dr. Sachin Joshi - Oncologist</option>
+      </select>
+
+      <label for="date">Appointment Date:</label>
+      <input type="date" id="date" name="date" required min="">
+
+      <label for="time">Available Time Slots:</label>
+      <select id="time" name="time" required>
+        <option value="">-- Select Date First --</option>
+      </select>
+
+      <button type="submit">Book Appointment</button>
+      <button type="button" onclick="goToHome()" class="cancel-btn">Go to Home</button>
+
+    </form>
+  </section>
+
+  <!-- Footer -->
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>MYHEALTHWAY</h3>
+      <p>Your trusted partner in health. We help you book appointments with expert doctors and stay healthy at your convenience.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="./appointment.html">Book Appointment</a></li>
+        <li><a href="index.html">About Us</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><strong>Email:</strong> support@myhealthway.com</p>
+      <p><strong>Phone:</strong> +91-4567823698</p>
+      <p><strong>Address:</strong> Pune, Maharashtra, India</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 MYHEALTHWAY. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="appointment.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
