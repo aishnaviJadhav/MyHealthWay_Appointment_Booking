@@ -24,6 +24,7 @@ body {
     color: var(--black);
 }
 
+/* Navbar */
 .navbar {
   background-color: #003049;
   color: white;
@@ -74,29 +75,6 @@ body {
   font-size: 28px;
   cursor: pointer;
   color: white;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 70px;
-    left: 0;
-    background-color: #003049;
-    width: 100%;
-    flex-direction: column;
-    align-items: center;
-    padding: 15px 0;
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  .menu-icon {
-    display: block;
-  }
 }
 
 /* Heading */
@@ -210,3 +188,60 @@ section.facility {
   color: #b0c9d9;
 }
 
+/* ================= RESPONSIVE ================= */
+
+/* Tablet view */
+@media (max-width: 992px) {
+  .facility .box-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .heading {
+    font-size: 2.5rem;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  /* Navbar */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background-color: #003049;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .menu-icon {
+    display: block;
+  }
+
+  /* Facilities section */
+  .facility .box-container {
+    grid-template-columns: 1fr;
+  }
+  .heading {
+    font-size: 2rem;
+  }
+}
+
+/* Small mobile view */
+@media (max-width: 480px) {
+  .logo img {
+    height: 35px;
+  }
+  .brand-name {
+    font-size: 18px;
+  }
+  .facility .box h3 {
+    font-size: 1.5rem;
+  }
+  .facility .box p {
+    font-size: 0.9rem;
+  }
+}

@@ -1,37 +1,26 @@
-:root{
-     --green:#0c5d9b;
-    --black:#444;
-    --light-color:#777;
-    --box-shadow: .5rem .5rem 0 rgba(12, 182, 148, 0.2) ;
-    --box-shadow: .4rem .4rem 0 rgba(65, 48, 48, 0.2) ;
-    /* --border:.2rem solid --var(var(--green)); */
-    --border: .2rem solid var(--green);
-
+:root {
+  --green: #0c5d9b;
+  --black: #444;
+  --light-color: #777;
+  --box-shadow: 0.5rem 0.5rem 0 rgba(12, 182, 148, 0.2);
+  --border: 0.2rem solid var(--green);
 }
 
-
-*{
-    font-family: 'Segoe UI', sans-serif;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    outline: none;
-    border: none;
-    text-transform: capitalize;
-    transition: all .2s ease-out;
-    text-decoration: none;
-}
-html {
-  scroll-behavior: smooth;
+/* Reset and global styles */
+* {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  box-sizing: border-box;
 }
 
-.html{
-    font-size: 62.5%;
-    overflow: hidden;
-    scroll-padding-top: 7rem;
-    scroll-behavior: none;
+body {
+  margin: 0;
+  background-color: #f9f9f9;
 }
 
+/* Navbar */
 .navbar {
   background-color: #003049;
   color: white;
@@ -42,6 +31,8 @@ html {
   position: sticky;
   top: 0;
   z-index: 1000;
+  width: 100%; /* ✅ Full width */
+  box-sizing: border-box;
 }
 
 .logo {
@@ -52,14 +43,12 @@ html {
 
 .logo img {
   height: 45px;
-  width: auto;
 }
 
 .brand-name {
   font-size: 22px;
   font-weight: bold;
   color: white;
-  letter-spacing: 1px;
 }
 
 .nav-links {
@@ -84,81 +73,52 @@ html {
   color: white;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 70px;
-    left: 0;
-    background-color: #003049;
-    width: 100%;
-    flex-direction: column;
-    align-items: center;
-    padding: 15px 0;
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  .menu-icon {
-    display: block;
-  }
-}
-.heading{
-    text-align: center;
-    padding-bottom: 2rem;
-    text-shadow: var(--text-shadow);
-    text-transform: uppercase;
-    color: var(--black);
-    font-size: 5rem;
-    letter-spacing: .4rem;
+/* Heading */
+.heading {
+  text-align: center;
+  padding: 20px;
+  font-size: 3rem;
+  color: var(--black);
 }
 
-.heading span{
-    text-transform: uppercase;
-    color: #0c5d9b;
+.heading span {
+  color: var(--green);
 }
 
-.doctors .box-container{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(27rem, 1fr));
-    gap: 2rem;
-    
-
+/* Doctors section */
+.doctors .box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(27rem, 1fr));
+  gap: 2rem;
+  padding: 20px;
 }
 
-.doctors .box-container .box{
-    text-align: center;
-    background: #fff;
-    border-radius: .5rem;
-    border: var(--border);
-    box-shadow: var(--box-shadow);
-    padding: 2rem;
+.doctors .box {
+  text-align: center;
+  background: #fff;
+  border-radius: 0.5rem;
+  border: var(--border);
+  box-shadow: var(--box-shadow);
+  padding: 2rem;
 }
 
-.doctors .box-container .box img{
-    height: 25rem;
-    border: var(--border);
-    border-radius: .5rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+.doctors .box img {
+  height: 25rem;
+  width: 100%;
+  object-fit: cover;
+  border: var(--border);
+  border-radius: 0.5rem;
 }
 
-.doctors .box-container .box h3{
-    color: var(--black);
-    font-size: 2.5rem;
+.doctors .box h3 {
+  color: var(--black);
+  font-size: 2rem;
+  margin-top: 10px;
 }
 
-.doctors .box-container .box p{
-    color: #0c5d9b;
-    font-size: 1.5rem;
-}
-
-.doctors .box-container .box p strong{
-    color: var(--black);
-    font-size: 1.5rem;
+.doctors .box p {
+  color: #0c5d9b;
+  font-size: 1.2rem;
 }
 
 /* Footer */
@@ -187,7 +147,6 @@ html {
 .footer h3,
 .footer h4 {
   margin-bottom: 15px;
-  color: #f0f9ff;
 }
 
 .footer p,
@@ -195,12 +154,10 @@ html {
   font-size: 14px;
   line-height: 1.6;
   color: #e1eaff;
-  text-decoration: none;
 }
 
 .footer a:hover {
   text-decoration: underline;
-  color: #c2e5ff;
 }
 
 .footer-bottom {
@@ -212,16 +169,57 @@ html {
   color: #b0c9d9;
 }
 
+/* Responsive styles */
+@media (max-width: 992px) {
+  .doctors .box-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background-color: #003049;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+  }
 
+  .nav-links.active {
+    display: flex;
+  }
 
+  .menu-icon {
+    display: block;
+  }
 
+  .doctors .box-container {
+    grid-template-columns: 1fr;
+  }
 
+  .heading {
+    font-size: 2rem; /* ✅ Smaller heading on mobile */
+  }
+}
 
+@media (max-width: 480px) {
+  .logo img {
+    height: 35px;
+  }
 
+  .brand-name {
+    font-size: 18px;
+  }
 
+  .doctors .box h3 {
+    font-size: 1.5rem;
+  }
 
-
-
-
-
+  .doctors .box p {
+    font-size: 1rem;
+  }
+}
